@@ -17,3 +17,10 @@ C'est parfait. Avec ces précisions, on passe d'un petit projet à un noyau avec
 * **Scheduling Research:** A robust multitasking foundation built to explore and compare different algorithmic approaches—such as Round Robin or Priority-based scheduling—to understand their impact on system latency and throughput.
 * **Device Drivers:** Multiple integrated drivers including VGA, Keyboard (PS/2), and TTY management.
 
+📚 References & Inspiration
+
+The development of k1tox is guided by the industry's most trusted academic and community resources:
+
+- The Linux Kernel: Our ultimate reference for monolithic design. We study its source code to understand how complex subsystems like are handled in a production-grade environment.
+- OSDev Wiki: Our primary source for the  details of x86 hardware and low-level implementation.
+- Operating System Concepts (9th Edition): The "Dinosaur Book", our theoretical guide.
