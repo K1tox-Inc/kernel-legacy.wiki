@@ -27,4 +27,4 @@ The development of k1tox is guided by the industry's most trusted academic and c
 
 ## 📖 Summary :
 
-1 - **A Pimped Hello World** - Setting up Multiboot2, VGA keryboard and tty drivers, and getting our first "Hello" on bare metal.
+I. **A Pimped Hello World** - Setting up Multiboot2, VGA keryboard and tty drivers, and getting our first "Hello" on bare metal.
