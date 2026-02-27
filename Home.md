@@ -24,3 +24,7 @@ The development of k1tox is guided by the industry's most trusted academic and c
 - The Linux Kernel: Our ultimate reference for monolithic design. We study its source code to understand how complex subsystems like are handled in a production-grade environment.
 - OSDev Wiki: Our primary source for the  details of x86 hardware and low-level implementation.
 - Operating System Concepts (9th Edition): The "Dinosaur Book", our theoretical guide.
+
+## 📖 Summary :
+
+[1. A Pimped Hello World] - Setting up Multiboot2, VGA keryboard and tty drivers, and getting our first "Hello" on bare metal.
