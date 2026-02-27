@@ -1,4 +1,4 @@
-# 💻 k1tox: Kernel From Scratch (x86_32)
+# 💻 K1tox: Kernel From Scratch (x86_32)
 
 Welcome to the official documentation :). This project is a deep dive into the **x86_32 architecture**. Our objective is to build a kernel starting from a simple "Hello World" to a fully functional, protected-mode distribution.
 
