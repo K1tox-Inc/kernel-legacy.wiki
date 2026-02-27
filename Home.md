@@ -25,6 +25,10 @@ The development of k1tox is guided by the industry's most trusted academic and c
 - OSDev Wiki: Our primary source for the  details of x86 hardware and low-level implementation.
 - Operating System Concepts (9th Edition): The "Dinosaur Book", our theoretical guide.
 
-## 📖 Summary :
+## Summary: From Zero to Distro
 
-I. **A Pimped Hello World** - Setting up Multiboot2, VGA keryboard and tty drivers, and getting our first "Hello" on bare metal.
+Here are the translations for those two points:
+
+* **Introduction** - The host requierements
+* **I. A Pimped Hello World** – Multiboot2 configuration and implementation of a minimal driver stack (VGA, Keyboard, TTY) to power a **micro-shell** from the very first boot.
+* **II. The Global Descriptor Table (GDT)** – Defining kernel segments, configuring privilege levels, and ensuring a clean transition to **protected 
