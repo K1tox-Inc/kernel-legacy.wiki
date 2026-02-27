@@ -17,7 +17,7 @@ C'est parfait. Avec ces précisions, on passe d'un petit projet à un noyau avec
 * **Scheduling Research:** A robust multitasking foundation built to explore and compare different algorithmic approaches—such as Round Robin or Priority-based scheduling—to understand their impact on system latency and throughput.
 * **Device Drivers:** Multiple integrated drivers including VGA, Keyboard (PS/2), and TTY management.
 
-📚 References & Inspiration
+## 📚 References & Inspiration
 
 The development of k1tox is guided by the industry's most trusted academic and community resources:
 
