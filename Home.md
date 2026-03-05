@@ -5,7 +5,6 @@ Welcome to the official documentation :). This project is a deep dive into the *
 ## Project Vision
 
 **k1tox** is more than just a hobby project; it is an educational journey into kernel engineering. Our goal is to master the x86_32 architecture by implementing modern features to bridge the gap between theoretical OS concepts and real-world implementation.
-C'est parfait. Avec ces précisions, on passe d'un petit projet à un noyau avec une architecture mémoire et processeur vraiment sérieuse. Mentionner le **COW (Copy-On-Write)** et les **algorithmes de scheduling** montre tout de suite que vous ne vous contentez pas du minimum syndical.
 
 ## Key Features
 
