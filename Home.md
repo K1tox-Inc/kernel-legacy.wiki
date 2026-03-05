@@ -30,4 +30,4 @@ Here are the translations for those two points:
 
 * **I. Introduction** - The host requierements
 * **II. A Pimped Hello World** – Multiboot2 configuration and implementation of a minimal driver stack (VGA, Keyboard, TTY) to power a **micro-shell** from the very first boot.
-* **III. The Global Descriptor Table (GDT)** – Defining kernel segments, configuring privilege levels, and ensuring a clean transition to **protected 
+* **III. The Global Descriptor Table (GDT)** – Defining kernel segments, configuring privilege levels, and ensuring a clean transition to **protected**
