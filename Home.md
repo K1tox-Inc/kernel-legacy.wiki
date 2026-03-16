@@ -13,7 +13,9 @@ Welcome to the official documentation :). This project is a deep dive into the *
 * **Copy-On-Write (COW):** Efficient memory management for process forking.
 * **Single-Core Architecture:** A uniprocessor (UP) design focusing on the core mechanics of context switching without the overhead of multi-core complexity.
 * **Preemptive Multitasking:** Although the system is single-threaded per process, it uses a timer-driven preemption to swap tasks automatically and simulate parallel execution.
-* **Scheduling Research:** A robust multitasking foundation built to explore and compare different algorithmic approaches—such as Round Robin or Priority-based scheduling—to understand their impact on system latency and throughput.
+* **Scheduling Research:** 
+**Scheduling Research**: A modular multitasking core using **FCFS**, **Round Robin**, and **MLFQ** algorithms. 
+scheduling—to understand their impact on system latency and throughput.
 * **Device Drivers:** Multiple integrated drivers including VGA, Keyboard (PS/2), and TTY management.
 
 ## References & Inspiration
