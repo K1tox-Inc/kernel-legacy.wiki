@@ -20,7 +20,7 @@ To ensure this isolation, the kernel is compiled in a **freestanding** environme
 
 ---
 
-## 2. Architecture: i386 (x86_32)
+## 2. Architecture: i386 (x86)
 
 **k1tox** targets the **Intel 32-bit (i386)** architecture. It is the ideal platform for mastering low-level concepts such as segmentation, paging, and privilege levels.
 
