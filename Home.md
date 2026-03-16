@@ -15,7 +15,6 @@ Welcome to the official documentation :). This project is a deep dive into the *
 * **Preemptive Multitasking:** Although the system is single-threaded per process, it uses a timer-driven preemption to swap tasks automatically and simulate parallel execution.
 * **Scheduling Research:** 
 **Scheduling Research**: A modular multitasking core using **FCFS**, **Round Robin**, and **MLFQ** algorithms. 
-scheduling—to understand their impact on system latency and throughput.
 * **Device Drivers:** Multiple integrated drivers including VGA, Keyboard (PS/2), and TTY management.
 
 ## References & Inspiration
